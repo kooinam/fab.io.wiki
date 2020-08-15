@@ -1,4 +1,4 @@
-Fab.io's Actor Model has the following features:
+Fab.io's Actor Model features the following:
 
 * **Event Driven**
 
