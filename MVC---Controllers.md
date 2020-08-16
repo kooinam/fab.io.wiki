@@ -1,1 +1,1 @@
-WIP
+An controller is reponsible for handling any request and producing the appropriate output.
