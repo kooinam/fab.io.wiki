@@ -24,7 +24,7 @@ func (bot *Bot) Run(context *actors.Context) error {
 * **Synchronized Worker**
 
 Deadlock arises when multiple workers are blocked waiting for each other while accessing shared resources. Actor Model comes to rescue by having **single synchronized worker** and ensuring resources integrity and minimal usage of lock.
-* _Distributed_
+* _Distributed Solutions_
 
 ## Getting Started
 
