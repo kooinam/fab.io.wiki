@@ -2,7 +2,7 @@
 
 1. ### MVC
 * [Controllers](https://github.com/kooinam/fabio/wiki/%5BMVC%5D-Controllers)
-* _Models_
+* [Models] (https://github.com/kooinam/fabio/wiki/%5BMVC%5D-Models)
 * _Views_
 2. ### Actor Model
 * [Actor Model](https://github.com/kooinam/fabio/wiki/Actor-Model)
