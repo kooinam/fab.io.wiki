@@ -20,7 +20,7 @@ func (controller *ChatController) RegisterHooksAndActions(hooksHandler *controll
 // add the following to application entry point
 fab.Setup()
 
-// register controller for namespace chat
+// register controller for chat namespace
 fab.ControllerManager().RegisterController("chat", &controllers.ChatController{})
 ```
 
