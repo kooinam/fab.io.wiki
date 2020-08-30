@@ -5,6 +5,6 @@
 * _Models_
 * _Views_
 2. ### Actor Model
-*. [Actor Model](https://github.com/kooinam/fabio/wiki/Actor-Model)
+* [Actor Model](https://github.com/kooinam/fabio/wiki/Actor-Model)
 3. ### Resources
-*. [Examples](https://github.com/kooinam/fabio/wiki/Examples)
+* [Examples](https://github.com/kooinam/fabio/wiki/Examples)
