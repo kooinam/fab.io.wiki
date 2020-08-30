@@ -5,8 +5,21 @@ Fab.io's Routings utilizes Socket.io's **namespaces** features. According to Soc
 
 To register a controller for one module, do the following:
 ```go
+// create a controller class that implements RegisterHooksAndActions
+
+// ChatController used for chat purposes
+type ChatController struct {
+}
+
+// RegisterHooksAndActions used to register hooks and actions
+func (controller *ChatController) RegisterHooksAndActions(hooksHandler *controllers.HooksHandler, actionsHandler *controllers.ActionsHandler) {
+  // used for registering hooks and actions later
+}
+```
+```go
 fab.Setup()
 
+// register controller for namespace chat
 fab.ControllerManager().RegisterController("chat", &controllers.ChatController{})
 ```
 
