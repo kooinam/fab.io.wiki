@@ -12,3 +12,11 @@ _WIP_
 
 _WIP_
 
+Fab.io's **model layer** handles the followings:
+* **Object Lifecycle & Validation Hooks**
+
+_WIP_
+
+* **Persisted Storage**
+
+_WIP_
