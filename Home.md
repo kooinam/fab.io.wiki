@@ -1,7 +1,10 @@
 # Table of Contents
-1. _MVC - Controllers_
-2. _MVC - Models_
-3. _MVC - Views_
-4. [Actor Model](https://github.com/kooinam/fabio/wiki/Actor-Model)
-5. _FSM_
-6. [Examples](https://github.com/kooinam/fabio/wiki/Examples)
+
+* ### MVC
+1. [Controllers](https://github.com/kooinam/fabio/wiki/%5BMVC%5D-Controllers)
+2. _Models_
+3. _Views_
+* ### Actor Model
+1. [Actor Model](https://github.com/kooinam/fabio/wiki/Actor-Model)
+* ### Resources
+1. [Examples](https://github.com/kooinam/fabio/wiki/Examples)
