@@ -12,6 +12,8 @@ _WIP_
 
 _WIP_
 
+***
+
 Fab.io's **model layer** handles the followings:
 * **Object Lifecycle & Validation Hooks**
 
