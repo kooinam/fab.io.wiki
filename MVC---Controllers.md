@@ -11,8 +11,13 @@ fab.ControllerManager().RegisterController("chat", &controllers.ChatController{}
 ```
 
 * **Hooks and Actions**
+
 _WIP_
+
 * **Rendering Response & Error Handling**
+
 _WIP_
+
 * **Broadcasting Events**
+
 _WIP_
