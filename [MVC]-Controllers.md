@@ -101,7 +101,7 @@ context.SetSuccessResult(helpers.H{
 ```go
 context.SetErrorResult(controllers.StatusError, fmt.Errorf("room is invalid"))
 ```
-**4. Joining a room in Socket.io - [References](https://socket.io/docs/rooms/)
+**4. Joining a room in Socket.io - [References](https://socket.io/docs/rooms/)**
 ```go
 context.SingleJoin(roomID)
 ```
