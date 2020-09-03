@@ -6,5 +6,6 @@
 * _Views_
 2. ### Actor Model
 * [Actor Model](https://github.com/kooinam/fabio/wiki/Actor-Model)
-3. ### Resources
+3. ### Initializations and Configurations
+4. ### Resources
 * [Examples](https://github.com/kooinam/fabio/wiki/Examples)
